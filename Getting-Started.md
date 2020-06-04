@@ -6,7 +6,7 @@ HOSS-Server should be hosted on a [Linux](https://www.linux.org/) server with [A
 | -------------------- | -------------- | ------------------ | ------------------------------------------------------------------------------------- |
 | Operating System     | Linux or macOS | Ubuntu 18.04.4 LTS | We require that the upload path should ends with `/`, which Windows uses `\` instead. |
 | Web Server           | Apache         | Apache2            | `.htaccess` is required to redirect 404 error page, which is an Apache standard.      |
-| Language Environment | PHP            | PHP 7.3            | The server scripts are written in PHP. So no second choice...                         |
+| Language Environment | PHP 5+         | PHP 7.3            | The server scripts are written in PHP. So no second choice...                         |
 | Database             | MySQL          | MySQL 5.7          | The system is designed to use MySQL database.                                         |
 
 We also highly recommend you to install phpMyAdmin to manage your MySQL database. 
