@@ -22,7 +22,7 @@ We also highly recommend you to install phpMyAdmin to manage your MySQL database
 # Attention
 
 - The MySQL database should output in `UTF-8`. 
-- Before the system get online, you should check your uploading limit in `php.ini`. 
+- Before the system get online, you should adjust your uploading limit to a proper value in `php.ini` based on your requirement and server plan. 
 	- `file_uploads = on` (Enable file uploads)
 	- `upload_max_filesize = 4G` (Set the maximum upload file size as 4GB)
 	- `post_max_size = 4G` (Set the maximum post request size as 4GB)
@@ -30,4 +30,4 @@ We also highly recommend you to install phpMyAdmin to manage your MySQL database
 	- `max_input_time = 3600` (Set the maximum data receiving time of each PHP page as 3600 seconds)
 	- `memory_limit = 4G` (Set the maximum RAM available of each PHP page as 4GB)
 - Make sure the directory authority is provided to the scripts to ensure the installation and the uploads. 
-- Do **NOT** use Internet Explorer or any other browsers powered by Trident (the core of IE)! The browser script of the system is not compatible in these ones. And we will **NOT** fix this bug! 
+- Do **NOT** use Internet Explorer or any other browsers powered by Trident (the core of IE)! The browser script of the system is not compatible in these ones. And we will **NOT** fix [this bug](https://github.com/zsz12251665/HOSS-Server/issues/3)! 
