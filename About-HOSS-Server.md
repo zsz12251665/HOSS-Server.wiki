@@ -17,6 +17,7 @@ During the COVID-19 outbreak, all the lectures were given online, so was the hom
 - `modify.php`: Modifying operation submit page
 - `sql.php`: MySQL interfaces repackaging functions
 - `upload.php`: Uploading operation submit page
+- `verify.php`: Verify the submission for specified homework of specified student submit page (API only)
 - `404.html`: HTTP 404 Error Page
 - `README.md`, `LICENCE`: Documents & Licence
 - `.htaccess`, `.gitignore`: Apache & Git configuration files (Please ignore it)
