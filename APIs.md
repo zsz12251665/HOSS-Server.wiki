@@ -50,6 +50,31 @@ The following is an example:
 ]
 ```
 
+# `verify.php`: Verify the submission status for specified homework of specified student
+
+## Request
+
+### Type
+
+POST
+
+### Fields
+
+| Name        | Type       | Description                                                                               |
+| ----------- | ---------- | ----------------------------------------------------------------------------------------- |
+| `StuName`   | **String** | Name of the student                                                                       |
+| `StuNumber` | **String** | Student number of the student                                                             |
+| `WorkTitle` | **String** | Upload keyword (field `directory` in the JSON from `homework.php`) of the target homework |
+
+## Feedback
+
+A piece of plain text explaining the submission status. HTTP Status also helps to determine the status. 
+
+| HTTP Status Code            | Description                                                       |
+| --------------------------- | ----------------------------------------------------------------- |
+| `200 OK`                    | The student has already submitted the specified homework.         |
+| `400 Bad Request`           | The student has not submitted the specified homework yet.         |
+
 # `upload.php`: Upload the homework
 
 ## Request
