@@ -6,15 +6,28 @@ We provides a number of APIs for developers to access our service from their app
 
 ### Type
 
-GET
+`POST` (*Recommended*, Parameters available)
+
+`GET` (Parameters unavailable)
 
 ### Fields
 
-None
+| Name        | Type       | Description                                |
+| ----------- | ---------- | ------------------------------------------ |
+| `StuName`   | **String** | *(Optional)* Name of the student           |
+| `StuNumber` | **String** | *(Optional)* Student number of the student |
 
 ## Feedback
 
-A piece of JSON which is an array containing a number of objects with the homework title as the member `title`, the upload keyword as the member `directory`, the deadline date as the member `deadline` and the number of students who have submitted this homework as the member `count`. 
+A piece of JSON which is an array containing a number of objects with the following members: 
+
+| Key Name    | Type        | Description                                                                       |
+| ----------- | ----------- | --------------------------------------------------------------------------------- |
+| `title`     | **String**  | homework title                                                                    |
+| `directory` | **String**  | upload keyword                                                                    |
+| `deadline`  | **String**  | deadline date in format of `YYYY-MM-DD`                                           |
+| `count`     | **Integer** | the number of students who have submitted this homework                           |
+| `checked`   | **Boolean** | whether the specific student has submitted the homework (`false` if not specific) |
 
 The following is an example: 
 
@@ -23,11 +36,12 @@ The following is an example:
 	{
 		"0": "C++ Source Code",
 		"title": "C++ Source Code",
-		"1": "C++_sourse_code",
-		"directory": "C++_sourse_code",
+		"1": "C++_source_code",
+		"directory": "C++_source_code",
 		"2": "2020-06-10",
 		"deadline": "2020-06-10",
-		"count": 1
+		"count": 1,
+		"checked": false
 	},
 	{
 		"0": "C++ Experiment Report (word)",
@@ -36,7 +50,8 @@ The following is an example:
 		"directory": "C++_report",
 		"2": "2020-06-10",
 		"deadline": "2020-06-10",
-		"count": 1
+		"count": 1,
+		"checked": false
 	},
 	{
 		"0": "\u7b2c\u5341\u56db\u6b21\u5927\u7269\u4f5c\u4e1a",
@@ -45,35 +60,11 @@ The following is an example:
 		"directory": "\u7b2c\u5341\u56db\u6b21\u5927\u7269\u4f5c\u4e1a",
 		"2": "2020-06-03",
 		"deadline": "2020-06-03",
-		"count": 28
+		"count": 28,
+		"checked": true
 	}
 ]
 ```
-
-# `verify.php`: Verify the submission status for specified homework of specified student
-
-## Request
-
-### Type
-
-POST
-
-### Fields
-
-| Name        | Type       | Description                                                                               |
-| ----------- | ---------- | ----------------------------------------------------------------------------------------- |
-| `StuName`   | **String** | Name of the student                                                                       |
-| `StuNumber` | **String** | Student number of the student                                                             |
-| `WorkTitle` | **String** | Upload keyword (field `directory` in the JSON from `homework.php`) of the target homework |
-
-## Feedback
-
-A piece of plain text explaining the submission status. HTTP Status also helps to determine the status. 
-
-| HTTP Status Code            | Description                                                       |
-| --------------------------- | ----------------------------------------------------------------- |
-| `200 OK`                    | The student has already submitted the specified homework.         |
-| `400 Bad Request`           | The student has not submitted the specified homework yet.         |
 
 # `upload.php`: Upload the homework
 
@@ -81,7 +72,7 @@ A piece of plain text explaining the submission status. HTTP Status also helps t
 
 ### Type
 
-POST
+`POST`
 
 ### Fields
 
@@ -110,7 +101,7 @@ A piece of plain text explaining the uploading status or the error. HTTP Status 
 
 ### Type
 
-POST
+`POST`
 
 ### Fields
 
@@ -137,7 +128,7 @@ A piece of plain text explaining the error when failed. HTTP Status also helps t
 
 ### Type
 
-POST
+`POST`
 
 ### Fields
 
