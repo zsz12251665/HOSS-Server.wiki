@@ -12,10 +12,10 @@ We provides a number of APIs for developers to access our service from their app
 
 ### Fields
 
-| Name        | Type       | Description                                |
-| ----------- | ---------- | ------------------------------------------ |
-| `StuName`   | **String** | *(Optional)* Name of the student           |
-| `StuNumber` | **String** | *(Optional)* Student number of the student |
+| Name     | Type       | Description                                |
+| -------- | ---------- | ------------------------------------------ |
+| `Name`   | **String** | *(Optional)* Name of the student           |
+| `Number` | **String** | *(Optional)* Student number of the student |
 
 ## Feedback
 
@@ -78,10 +78,10 @@ The following is an example:
 
 | Name        | Type       | Description                                                                               |
 | ----------- | ---------- | ----------------------------------------------------------------------------------------- |
-| `StuName`   | **String** | Name of the student                                                                       |
-| `StuNumber` | **String** | Student number of the student                                                             |
-| `WorkTitle` | **String** | Upload keyword (field `directory` in the JSON from `homework.php`) of the target homework |
-| `WorkFile`  | **File**   | Uploading homework file                                                                   |
+| `Name`      | **String** | Name of the student                                                                       |
+| `Number`    | **String** | Student number of the student                                                             |
+| `Directory` | **String** | Upload keyword (field `directory` in the JSON from `homework.php`) of the target homework |
+| `File`      | **File**   | Uploading homework file                                                                   |
 
 ## Feedback
 
@@ -105,10 +105,10 @@ A piece of plain text explaining the uploading status or the error. HTTP Status 
 
 ### Fields
 
-| Name        | Type       | Description                                                                               |
-| ----------- | ---------- | ----------------------------------------------------------------------------------------- |
-| `Password`  | **String** | The administrator password                                                                |
-| `WorkTitle` | **String** | Upload keyword (field `directory` in the JSON from `homework.php`) of the target homework |
+| Name       | Type       | Description                                                                               |
+| ---------- | ---------- | ----------------------------------------------------------------------------------------- |
+| `Password` | **String** | The administrator password                                                                |
+| `Target`   | **String** | Upload keyword (field `directory` in the JSON from `homework.php`) of the target homework |
 
 ## Feedback
 
